@@ -1,4 +1,2 @@
-Add github and gitlab icons with links
-Update picture
-Handle contact me form
-Fix weather prediction service
+Add a small admin view to read stored messages (deferred — needs auth decision)
+Set CONTACT_WEBHOOK_URL on render.com to a Slack/Discord incoming-webhook URL to receive submissions

@@ -369,6 +369,12 @@ form .btn2 {
   cursor: pointer;
 }
 
+.form-status {
+  margin-top: 15px;
+  color: #ff004f;
+  font-size: 16px;
+}
+
 .copyright {
   width: 100%;
   text-align: center;

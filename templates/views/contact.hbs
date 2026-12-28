@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Contact</title>
+    <title>{{title}}</title>
     <script src="https://kit.fontawesome.com/ae693b5da6.js" crossorigin="anonymous"></script>
-    <link rel="stylesheet" href="./css/styleSheet.css" />
+    <link rel="stylesheet" href="/css/styleSheet.css" />
   </head>
   <body>
     <div id="header">
@@ -22,21 +22,22 @@
             <p><i class="fa-solid fa-paper-plane"></i>shaleenbathla@gmail.com</p>
             <p><i class="fa-solid fa-mobile-screen-button"></i>0123456789 (call me :))</p>
             <div class="social-icons">
-              <a href="https://facebook.com/warner.strum"><i class="fa-brands fa-facebook"></i></a>
-              <a href="https://mobile.twitter.com/BathlaShaleen"><i class="fa-brands fa-square-x-twitter"></i></a>
-              <a href="https://instagram.com/shaleenbathla?igshid=OGQ5ZDc2ODk2ZA=="><i class="fa-brands fa-instagram"></i></a>
-              <a href="https://linkedin.com/in/shaleenbathla">
-                <i class="fa-brands fa-linkedin"></i>
-              </a>
+              <a href="https://github.com/shaleenbathla" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+              <a href="https://gitlab.com/shaleenbathla" aria-label="GitLab"><i class="fa-brands fa-gitlab"></i></a>
+              <a href="https://linkedin.com/in/shaleenbathla" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+              <a href="https://mobile.twitter.com/BathlaShaleen" aria-label="Twitter"><i class="fa-brands fa-square-x-twitter"></i></a>
+              <a href="https://instagram.com/shaleenbathla" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+              <a href="https://facebook.com/warner.strum" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
             </div>
             <a href="/img/my-cv.pdf" download class="btn btn2">Download CV</a>
           </div>
           <div class="contact-right">
-            <form>
+            <form action="/contact" method="POST">
               <input type="text" name="Name" placeholder="Your Name" required />
               <input type="email" name="email" placeholder="Your email" required />
               <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
               <button type="submit" class="btn btn2">Submit</button>
+              {{#if status}}<p class="form-status">{{status}}</p>{{/if}}
             </form>
           </div>
         </div>
