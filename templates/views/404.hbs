@@ -1,14 +1,22 @@
 <!DOCTYPE html>
-<html>
-    <head>
-        <title>404</title>
-        <link rel="stylesheet" href="./css/styles.css">
-    </head>
-    <body>
-        <div class="main-content">
-            {{>header}}
-            <p>{{errorMessage}}</p>
-        </div>
-        {{>footer}}
-    </body>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{{title}}</title>
+    <script src="https://kit.fontawesome.com/ae693b5da6.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="/css/styleSheet.css" />
+  </head>
+  <body>
+    <div id="header">
+      <div class="container">
+        {{>header}}
+      </div>
+    </div>
+    <div class="container">
+      <h1 class="sub-title">{{title}}</h1>
+      <p>{{errorMessage}}</p>
+    </div>
+    {{>footer}}
+  </body>
 </html>
